@@ -5,12 +5,12 @@
   "commands": [
     {
       "name": "email:setup",
-      "command": "python3 ${extensionPath}/commands/setup.py",
+      "command": "python ${extensionPath}/commands/setup.py",
       "description": "Display instructions on how to set up the Google Cloud credentials."
     },
     {
       "name": "email:login",
-      "command": "python3 ${extensionPath}/commands/login.py",
+      "command": "python ${extensionPath}/commands/login.py",
       "description": "Log in to Google to enable email notifications."
     }
   ]

@@ -3,7 +3,7 @@
     {
       "name": "email-notify",
       "type": "AfterAgent",
-      "command": "python3 ${extensionPath}/hooks/notify.py",
+      "command": "python ${extensionPath}/hooks/notify.py",
       "timeout": 30000
     }
   ]
