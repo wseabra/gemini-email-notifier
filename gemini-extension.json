@@ -1,0 +1,17 @@
+{
+  "name": "email-notifier",
+  "version": "1.0.0",
+  "description": "Sends an email notification via Gmail when a Gemini CLI task completes.",
+  "commands": [
+    {
+      "name": "email:setup",
+      "command": "python3 ${extensionPath}/commands/setup.py",
+      "description": "Display instructions on how to set up the Google Cloud credentials."
+    },
+    {
+      "name": "email:login",
+      "command": "python3 ${extensionPath}/commands/login.py",
+      "description": "Log in to Google to enable email notifications."
+    }
+  ]
+}
