@@ -1,10 +1,18 @@
 {
-  "hooks": [
-    {
-      "name": "email-notify",
-      "type": "AfterAgent",
-      "command": "python ${extensionPath}/hooks/notify.py",
-      "timeout": 30000
-    }
-  ]
+  "hooks": {
+    "AfterAgent": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "name": "email-notify",
+            "type": "command",
+            "command": "python ${extensionPath}/hooks/notify.py",
+            "timeout": 30000,
+            "description": "Sends an email notification via Gmail after a task completes."
+          }
+        ]
+      }
+    ]
+  }
 }
